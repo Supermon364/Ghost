@@ -1,0 +1,14 @@
+AdGuard Popup Blocker (original userscript, bundled unmodified)
+Version: 2.5.120
+Source: https://userscripts.adtidy.org/release/popup-blocker/2.5/popupblocker.user.js
+Project: https://github.com/AdguardTeam/PopupBlocker
+License: LGPL-3.0 (see LICENSE-LGPL-3.0.txt in this folder)
+SHA-256 of popupblocker.user.js as downloaded 2026-12-25:
+b821042264fa96946376154b1bf4589c5934abc97033db58920a128c01e58638
+
+Pharaoh Ghost injects this script at document start when the user enables
+"AdGuard Popup Blocker" in the store, with a small compatibility shim for
+GM_getValue/GM_setValue (backed by the site's localStorage),
+GM_getResourceURL (returns empty so no font is fetched from a CDN), and
+unsafeWindow (= window), plus a guard honouring the script's own @exclude
+list. The script file itself is not modified.

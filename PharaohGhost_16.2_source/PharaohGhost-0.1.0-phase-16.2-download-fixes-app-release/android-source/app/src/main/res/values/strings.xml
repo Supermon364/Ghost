@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الشبح الفرعوني</string>
+    <string name="notifications_title">الإشعارات</string>
+    <string name="notifications_message">نحتاج إلى إذن الإظهار لعرض تنزيلاتك والتقدم الجاري. يسمح التطبيق بإشعارات فقط عند بدء أول تنزيل.</string>
+</resources>
